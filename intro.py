@@ -1,0 +1,5 @@
+print("Hello")
+print("My name is Gajulapalli Sabiha")
+print("I am from class BSC CSE")
+print("Section A")
+print("USN: 1RUA24SCS0035")
